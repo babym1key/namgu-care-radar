@@ -12,7 +12,7 @@
 |---|---|---|
 | ![대시보드](docs/screenshots/1-dashboard.png) | ![가구 상세](docs/screenshots/3-household.png) | ![관찰 입력](docs/screenshots/6-observe-form.png) |
 
-더 많은 화면: [`docs/screenshots/`](docs/screenshots/)
+더 많은 화면: [`docs/screenshots/`](docs/screenshots/) (`live-*` 는 실제 Supabase 연결 상태의 공개 사이트 화면)
 
 ---
 
@@ -99,7 +99,7 @@ scripts/build-seed-sql.mjs   seed.sql 생성
    update public.profiles set role = 'officer' where email = '본인이메일@example.com';
    ```
    이후 다른 사람의 승인·담당 동 지정은 사이트의 **설정 → 사용자 관리**에서 합니다.
-6. **AI(Gemini) 켜기 — 선택**
+6. **AI(Gemini) 켜기 — 선택** (Windows PowerShell 에서는 `npx` 대신 `npx.cmd` 를 쓰세요)
    ```bash
    npx supabase login
    npx supabase link --project-ref <프로젝트ID>
