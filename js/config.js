@@ -10,8 +10,8 @@
 // 두 값이 비어 있으면 "데모 모드": 가상 데이터를 이 브라우저에만 저장해서
 // 로그인 없이 화면을 둘러볼 수 있습니다.
 // =====================================================================
-export const SUPABASE_URL = "";
-export const SUPABASE_ANON_KEY = "";
+export const SUPABASE_URL = "https://bjprvthaidniwsoqoolk.supabase.co";
+export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJqcHJ2dGhhaWRuaXdzb3Fvb2xrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxMTgxMzcsImV4cCI6MjExMTY5NDEzN30.oJqQKaIIK_7TbD08gtbhUKDux5kx-cBO2GEfPN8Uh9g";
 
 // 위 값이 있어도 주소 끝에 ?demo=1 을 붙이면 데모 모드로 볼 수 있습니다 (?demo=0 으로 해제).
 const qs = new URLSearchParams(location.search);
